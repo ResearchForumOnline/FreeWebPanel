@@ -1,7 +1,9 @@
 # FreeWebPanel
 
 ![FreeWebPanel GitHub hero](assets/FreeWebPanelCover.png.png)
+
 I Closed down freewebpanel.com maybe you could buy it but i no longer own that domain and have no relation with it now or in the future, unless i bought it back again which i am not planning too as i owned over 50 domains now just 3.
+
 [![Website](https://img.shields.io/badge/website-freewebpanel.com-168bff?style=for-the-badge)](https://freewebpanel.com/)
 [![Install](https://img.shields.io/badge/install-GitHub%20wrapper-12c7ff?style=for-the-badge)](#quick-install)
 [![ZSEC](https://img.shields.io/badge/security-ZSEC%20Auto%20Updates-16a34a?style=for-the-badge)](https://github.com/ResearchForumOnline/ZSEC)
