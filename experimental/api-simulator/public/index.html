@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="session-token" content="__SESSION_TOKEN__">
+  <title>FreeWebPanel | Local Simulation</title>
+  <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="mark">F</span><div><b>FreeWebPanel</b><small>Local simulation</small></div></div><span class="badge">EXPERIMENTAL</span></header>
+<main>
+  <section class="hero"><div><p class="eyebrow">RECONSTRUCTION PREVIEW</p><h1>Your hosting workspace</h1><p>Explore how accounts, websites and database requests fit together.</p></div><span class="hero-icon" aria-hidden="true">◇</span></section>
+  <aside class="notice"><strong>Simulation only.</strong> Nothing is hosted or provisioned. No data persists when the local process stops.</aside>
+  <div class="stats" aria-label="Simulation summary"><div><span>ACCOUNTS</span><b id="account-count">0</b></div><div><span>WEBSITES</span><b id="site-count">0</b></div><div><span>DATABASES</span><b id="database-count">0</b></div><div><span>QUEUED JOBS</span><b id="job-count">0</b></div></div>
+  <p id="message" role="status" aria-live="polite"></p>
+  <div class="grid">
+    <section class="card"><h2>Create account</h2><p>Start with an account name.</p><form id="account-form"><label for="account-name">Account name</label><input id="account-name" name="name" placeholder="example" required pattern="[a-z][a-z0-9_]{0,31}"><button>Create simulated account</button></form></section>
+    <section class="card"><h2>Request a website</h2><p>Record a site against an account.</p><form id="site-form"><label for="site-account">Account</label><select id="site-account" name="accountId" required></select><label for="site-name">Site name</label><input id="site-name" name="name" placeholder="my_site" required pattern="[a-z][a-z0-9_]{0,31}"><label for="site-domain">Domain</label><input id="site-domain" name="domain" placeholder="example.test" required><button>Queue simulated site</button></form></section>
+    <section class="card"><h2>Request a database</h2><p>Record a database request for a site.</p><form id="database-form"><label for="database-account">Account</label><select id="database-account" name="accountId" required></select><label for="database-site">Website</label><select id="database-site" name="siteId" required></select><label for="database-name">Database name</label><input id="database-name" name="name" placeholder="site_db" required pattern="[a-z][a-z0-9_]{0,31}"><label for="database-user">Database user</label><input id="database-user" name="username" placeholder="site_user" required pattern="[a-z][a-z0-9_]{0,31}"><button>Queue simulated database</button></form></section>
+  </div>
+  <section class="activity card"><div><h2>Recent activity</h2><p>Requests remain queued; this preview has no worker.</p></div><ul id="activity-list"><li>No activity yet.</li></ul></section>
+</main><footer>FreeWebPanel reconstruction preview · No hosting services are changed</footer>
+</body></html>
