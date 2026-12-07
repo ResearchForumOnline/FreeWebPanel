@@ -16,6 +16,10 @@ This GitHub repository now includes the first buildable [Free Core control-plane
 
 The source boundary is deliberate: public Core code is testable here, while Pro automation, payment settlement, signing keys, customer data, private themes, and production inventory remain outside the repository.
 
+## Experimental reconstruction
+
+An [MIT-licensed in-memory API simulator](experimental/api-simulator/README.md) demonstrates reconstructed account, site and database request logic. It is incomplete and performs no real hosting or provisioning; it is separate from the public Core and installer.
+
 ## Why FreeWebPanel Exists
 
 Hosting should not start with a license bill before a server has customers. FreeWebPanel gives server owners and hosting providers a clean Free Core path first:
