@@ -1,5 +1,9 @@
 # FreeWebPanel Core Source
 
+## Licensing
+
+Effective 7 December 2026, Shafaet Brady Hussain additionally offers the original FreeWebPanel Core code he owns in this directory under the [MIT License](LICENSE-MIT). Recipients may instead continue to use the existing [Apache-2.0 grant](../LICENSE); this additional permission does not withdraw earlier rights. Third-party dependencies and any separately attributed contributions retain their own licences; this notice does not relicense them. The MIT grant covers only author-owned material actually in this directory and does not imply that the complete panel or its missing source is included.
+
 This directory is the public, buildable Free Core control-plane source. It is intentionally smaller than the hosted FreeWebPanel release and intentionally excludes Pro automation, payment settlement, vendor signing keys, customer data, private themes, and production deployment inventory.
 
 The first public source slice provides:
