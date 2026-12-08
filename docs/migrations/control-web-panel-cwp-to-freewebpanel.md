@@ -1,16 +1,12 @@
 # Control Web Panel / CWP To FreeWebPanel
 
+> **Historical notes.** The hosted installer and preflight tools are retired. Do not run old commands. See the [retirement notice](../INSTALL.md).
+
 FreeWebPanel can plan an in-place takeover from Control Web Panel / CWP so the server can keep its public role while the old panel layer is replaced.
 
 ## Preflight
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel cwp \
-  --preflight-only
-```
+*Hosted command removed; no supported installer is available.*
 
 ## Inventory Focus
 
@@ -29,13 +25,7 @@ Many CWP servers already host live customer domains on the server IP. FreeWebPan
 
 ## Proceed
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel cwp \
-  --confirm-panel-replace BACKUP_READY
-```
+*Hosted command removed; no supported installer is available.*
 
 ## Validation
 

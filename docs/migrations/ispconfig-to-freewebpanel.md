@@ -1,16 +1,12 @@
 # ISPConfig To FreeWebPanel
 
+> **Historical notes.** The hosted installer and preflight tools are retired. Do not run old commands. See the [retirement notice](../INSTALL.md).
+
 FreeWebPanel takeover planning can help replace ISPConfig on single-server hosting nodes. Multi-server ISPConfig setups require extra caution because services may be split across web, DNS, mail, and database nodes.
 
 ## Preflight
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel ispconfig \
-  --preflight-only
-```
+*Hosted command removed; no supported installer is available.*
 
 ## Inventory Focus
 
@@ -30,10 +26,4 @@ If ISPConfig is managing multiple machines, do not run a single-node takeover un
 
 ## Proceed
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel ispconfig \
-  --confirm-panel-replace BACKUP_READY
-```
+*Hosted command removed; no supported installer is available.*

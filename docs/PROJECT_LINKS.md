@@ -2,10 +2,10 @@
 
 ## FreeWebPanel
 
-- Website: [https://freewebpanel.com/](https://freewebpanel.com/)
+- [Free Core source](../core/README.md)
 - GitHub: [https://github.com/ResearchForumOnline/FreeWebPanel](https://github.com/ResearchForumOnline/FreeWebPanel)
 - Videos: [docs/VIDEOS.md](VIDEOS.md)
-- Install guide: [docs/INSTALL.md](INSTALL.md)
+- [Installer retirement notice](INSTALL.md)
 - Licensing and protection: [docs/LICENSING_AND_PROTECTION.md](LICENSING_AND_PROTECTION.md)
 
 ## TalkToAI Ecosystem

@@ -8,7 +8,7 @@ FreeWebPanel welcomes useful public contributions to the Free Core installer ent
 - Migration guide fixes for real panel replacement workflows.
 - Documentation that helps providers understand DNS, SSL, mail, backups, and rollback.
 - Bug reports with logs, OS version, install command, and server profile.
-- Small installer wrapper improvements that keep the official FreeWebPanel.com release channel intact.
+- Documentation improvements that keep the hosted installer retired and distinguish it from the public Core.
 
 ## Repository Boundary
 

@@ -1,6 +1,6 @@
 # Changelog
 
-Notable public repository updates are tracked here. Production release bundles remain controlled by FreeWebPanel.com.
+Notable public repository updates are tracked here. The hosted release channel is retired; earlier entries describe its historical operation.
 
 ## 2026-07-10
 

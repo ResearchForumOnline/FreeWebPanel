@@ -1,18 +1,14 @@
 # Generic Panel Takeover
 
+> **Historical notes.** The hosted installer and preflight tools are retired. Do not run old commands. See the [retirement notice](../INSTALL.md).
+
 Use the generic takeover path when the server has a custom panel, a small unmanaged stack, an unsupported panel, or a mixed hosting environment.
 
 Generic does not mean careless. It means FreeWebPanel starts with inventory instead of panel-specific assumptions.
 
 ## Preflight
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel generic \
-  --preflight-only
-```
+*Hosted command removed; no supported installer is available.*
 
 ## Inventory Focus
 
@@ -38,13 +34,7 @@ curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/ma
 
 ## Proceed
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel generic \
-  --confirm-panel-replace BACKUP_READY
-```
+*Hosted command removed; no supported installer is available.*
 
 ## Rule
 

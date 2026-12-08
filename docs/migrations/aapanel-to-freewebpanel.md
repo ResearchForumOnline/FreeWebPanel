@@ -1,16 +1,12 @@
 # aaPanel To FreeWebPanel
 
+> **Historical notes.** The hosted installer and preflight tools are retired. Do not run old commands. See the [retirement notice](../INSTALL.md).
+
 FreeWebPanel takeover planning can replace aaPanel on a hosting server while aiming to keep the same server and IP when the web, DNS, mail, and database state is clear.
 
 ## Preflight
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel aapanel \
-  --preflight-only
-```
+*Hosted command removed; no supported installer is available.*
 
 ## Inventory Focus
 
@@ -30,10 +26,4 @@ aaPanel environments can vary because many services are installed through its ap
 
 ## Proceed
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel aapanel \
-  --confirm-panel-replace BACKUP_READY
-```
+*Hosted command removed; no supported installer is available.*

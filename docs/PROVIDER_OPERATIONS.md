@@ -80,6 +80,6 @@ ZSEC is separate from FreeWebPanel. It focuses on security-only operating system
 
 ## Support Positioning
 
-Free Core is public and usable. Official Pro, paid support, release bundles, update signing, and commercial response are controlled by FreeWebPanel.com.
+Free Core is public and usable. The former hosted release, licensing and support channels are retired. See the [retirement notice](RELEASE_CHANNEL.md).
 
 This helps keep the open-source entry point useful while protecting the service work needed to maintain a hosting product responsibly.

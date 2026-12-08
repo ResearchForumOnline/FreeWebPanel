@@ -1,16 +1,12 @@
 # Plesk To FreeWebPanel
 
+> **Historical notes.** The hosted installer and preflight tools are retired. Do not run old commands. See the [retirement notice](../INSTALL.md).
+
 FreeWebPanel takeover planning can help a host move from Plesk to a FreeWebPanel control layer while keeping the same server and IP where the platform state allows it.
 
 ## Preflight
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel plesk \
-  --preflight-only
-```
+*Hosted command removed; no supported installer is available.*
 
 ## Inventory Focus
 
@@ -29,10 +25,4 @@ Plesk uses subscription and service-plan concepts that should be mapped into Fre
 
 ## Proceed
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel plesk \
-  --confirm-panel-replace BACKUP_READY
-```
+*Hosted command removed; no supported installer is available.*

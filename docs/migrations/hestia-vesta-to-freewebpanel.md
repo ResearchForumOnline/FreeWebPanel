@@ -1,16 +1,12 @@
 # HestiaCP / VestaCP To FreeWebPanel
 
+> **Historical notes.** The hosted installer and preflight tools are retired. Do not run old commands. See the [retirement notice](../INSTALL.md).
+
 FreeWebPanel takeover planning can replace HestiaCP or VestaCP while preserving the same server and IP where the server is healthy and backups are verified.
 
 ## Preflight
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel hestia \
-  --preflight-only
-```
+*Hosted command removed; no supported installer is available.*
 
 Use `--replace-panel vesta` only when the installer lane supports it. Otherwise use the Hestia/Vesta inventory path and `generic` as the safe planning flag.
 
@@ -31,10 +27,4 @@ Hestia/Vesta-style servers can be clean to inventory, but mail, DNS, and templat
 
 ## Proceed
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel hestia \
-  --confirm-panel-replace BACKUP_READY
-```
+*Hosted command removed; no supported installer is available.*

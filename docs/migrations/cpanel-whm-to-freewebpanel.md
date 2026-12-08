@@ -1,5 +1,7 @@
 # cPanel / WHM To FreeWebPanel
 
+> **Historical notes.** The hosted installer and preflight tools are retired. Do not run old commands. See the [retirement notice](../INSTALL.md).
+
 FreeWebPanel can plan an in-place takeover from cPanel / WHM so a host can move away from old licensing pressure without automatically moving servers or changing the public IP.
 
 ## Positioning
@@ -8,13 +10,7 @@ The goal is not to copy the old panel. The goal is to keep the hosting business 
 
 ## Preflight
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel cpanel \
-  --preflight-only
-```
+*Hosted command removed; no supported installer is available.*
 
 ## Inventory Focus
 
@@ -42,13 +38,7 @@ curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/ma
 
 ## Proceed
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel cpanel \
-  --confirm-panel-replace BACKUP_READY
-```
+*Hosted command removed; no supported installer is available.*
 
 ## Strong Message
 

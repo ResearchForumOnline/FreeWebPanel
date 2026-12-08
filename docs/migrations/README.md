@@ -1,5 +1,7 @@
 # FreeWebPanel In-Place Panel Takeover Center
 
+> **Historical notes.** The hosted installer and preflight tools are retired. Do not run old commands. See the [retirement notice](../INSTALL.md).
+
 FreeWebPanel is designed for hosts that want to replace an old hosting control panel without rebuilding their whole business around a new server.
 
 The goal is simple:
@@ -35,23 +37,11 @@ This is not a blind one-click wipe. Hosting servers carry websites, mailboxes, d
 
 Run preflight before any takeover:
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel generic \
-  --preflight-only
-```
+*Hosted command removed; no supported installer is available.*
 
 Only proceed after verified off-server backups:
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel generic \
-  --confirm-panel-replace BACKUP_READY
-```
+*Hosted command removed; no supported installer is available.*
 
 Replace `generic` with `cpanel`, `cwp`, `directadmin`, `plesk`, `cyberpanel`, `hestia`, `webmin`, `virtualmin`, `ispconfig`, or `aapanel` when targeting a known panel.
 

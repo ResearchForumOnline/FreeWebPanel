@@ -1,53 +1,10 @@
-# Official Release Channel
+# FreeWebPanel release channel retired
 
-GitHub is the public install entry point. The official release channel is FreeWebPanel.com.
+The former domain is no longer a FreeWebPanel release, update, licensing, or support channel. Do not download or run installers or bundles from it. Older checksums and instructions are historical and do not authenticate anything currently served there.
 
-## Current Public URLs
+The public sources remain available on GitHub:
 
-Installer:
+- [Free Core source](../core/README.md): the local control-plane foundation, not a production hosting installer.
+- [Local API simulator](../experimental/api-simulator/README.md): an in-memory demonstration that does not provision services.
 
-```text
-https://freewebpanel.com/downloads/thcz-install.sh
-```
-
-Foundation bundle:
-
-```text
-https://freewebpanel.com/downloads/thcz-foundation-latest.tar.gz
-```
-
-RHEL-family preflight wrapper:
-
-```text
-https://freewebpanel.com/downloads/freewebpanel-rhel-family-preflight.sh
-```
-
-ZeroMint AIOS / OpenZero AIOS wrapper:
-
-```text
-https://freewebpanel.com/downloads/freewebpanel-openzero-aios-install.sh
-```
-
-## Current Bundle Checksum
-
-Latest bundle checked when this GitHub entry point was updated:
-
-```text
-99B40BA21864A9A5212498EB2DF51CF2A76FF090252D4695D741A028D5168EAF  thcz-foundation-latest.tar.gz
-```
-
-This bundle ships compiled/minified runtime assets, includes `THEME-ASSET-LICENSE.txt`, and strips source maps plus test/spec files from the install/update archive.
-
-The current bundle changes when FreeWebPanel.com publishes a new release. The official website/update channel is authoritative for the latest production bundle.
-
-## Why The Bundle Is Not Fully Mirrored Here
-
-The GitHub repository should stay clean and useful for installers, documentation, issues, and Free Core collaboration. The official website remains responsible for:
-
-- Release bundle hosting
-- Pro licensing
-- Commercial support
-- Update signing and release staging
-- Paid vendor features
-- Billing and vendor-controlled services
-- Private theme source and Pro theme modules
+No replacement hosted production or update channel is announced here. Older copies and installed updaters are not changed by this notice. See [the installer retirement notice](INSTALL.md).

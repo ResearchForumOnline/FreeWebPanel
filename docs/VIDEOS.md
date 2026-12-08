@@ -1,5 +1,7 @@
 # FreeWebPanel Videos And Public Media
 
+These videos are historical. Do not use hosted installer or update links shown in them.
+
 This page collects public videos and project media for FreeWebPanel and related TalkToAI systems.
 
 ## Featured FreeWebPanel Videos
@@ -31,7 +33,7 @@ Use this video when explaining the Free Core idea: install, host, update, and gr
 ## Full Video Library
 
 - QuantumZero101 channel: [https://www.youtube.com/@quantumzero101/videos](https://www.youtube.com/@quantumzero101/videos)
-- FreeWebPanel website: [https://freewebpanel.com/](https://freewebpanel.com/)
+- [Free Core source](../core/README.md)
 - TalkToAI: [https://talktoai.org/](https://talktoai.org/)
 
 ## Suggested Future Videos

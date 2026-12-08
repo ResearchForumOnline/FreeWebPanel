@@ -27,7 +27,7 @@ The public repository and release bundle should not include:
 
 ## Why It Cannot Be Perfectly Hidden
 
-Any browser-rendered panel must send CSS and JavaScript to the browser. A determined person with panel access can inspect rendered CSS and JS. FreeWebPanel therefore protects the theme work by shipping only compiled runtime assets, keeping source private, preserving official trademarks, and controlling the official update and Pro channel through FreeWebPanel.com.
+Any browser-rendered panel must send CSS and JavaScript to the browser. A determined person with panel access can inspect rendered CSS and JS. FreeWebPanel therefore protects the theme work by shipping only compiled runtime assets, keeping source private, preserving official trademarks.
 
 ## Allowed Use
 

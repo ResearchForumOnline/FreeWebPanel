@@ -1,5 +1,7 @@
 # Same Server, Same IP Takeover
 
+> **Historical notes.** The hosted installer and preflight tools are retired. Do not run old commands. See the [retirement notice](../INSTALL.md).
+
 FreeWebPanel takeover is built for the situation hosting providers actually face: the server is already live, customers already point domains at it, and changing every DNS record or moving every account would create downtime, support tickets, and risk.
 
 The preferred plan is an in-place replacement: keep the hosting node and public IP stable where the server state allows it, then replace the old control panel with FreeWebPanel workflows.
@@ -27,25 +29,13 @@ Moving servers can mean DNS delays, customer confusion, broken mail, lost SSL st
 
 ## Preflight Command
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel generic \
-  --preflight-only
-```
+*Hosted command removed; no supported installer is available.*
 
 ## Proceed Command
 
 Use only after off-server backups are verified:
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/ResearchForumOnline/FreeWebPanel/main/install.sh | sudo bash -s -- \
-  --hostname panel.example.com \
-  --email admin@example.com \
-  --replace-panel generic \
-  --confirm-panel-replace BACKUP_READY
-```
+*Hosted command removed; no supported installer is available.*
 
 ## Non-Negotiable Safety Gates
 

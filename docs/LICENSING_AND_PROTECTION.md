@@ -4,9 +4,9 @@ FreeWebPanel uses an open-core model.
 
 ## Free Core
 
-Free Core is the public entry point for hosting providers and server owners who want to install a modern Linux hosting control panel from GitHub or FreeWebPanel.com.
+[Free Core](../core/README.md) is the public control-plane source.
 
-Free Core includes the public installer path, panel shell, account workflow, domain/DNS tools, file manager, security guidance, update lane, and the normal hosting controls required to start operating a server.
+The public source does not include a hosted production installer or update channel.
 
 The Free Core repository is licensed under Apache License 2.0.
 
@@ -22,17 +22,9 @@ The Apache License for Free Core does not grant rights to:
 - Access private release signing keys, billing keys, vendor infrastructure, or support systems
 - Bypass official Pro licensing, support, or update channels
 
-## Official Commercial Channel
+## Hosted services retired
 
-The official commercial channel is:
-
-```text
-https://freewebpanel.com/
-```
-
-Only FreeWebPanel.com is authorised to sell official FreeWebPanel Pro access, commercial licenses, paid support, managed update services, vendor support, and official branded services.
-
-A server owner may install Free Core and host their own customers. They may not sell fake FreeWebPanel licenses or claim that unofficial modified builds are official FreeWebPanel releases.
+The former domain is no longer an official channel for any downloads, updates, licensing, or support.
 
 ## Theme Asset Boundary
 
@@ -49,7 +41,7 @@ Public web software cannot be made impossible to copy, especially when an open-s
 - Ship minified production runtime assets without source maps.
 - Strip test/spec/source-adjacent files from install and update bundles.
 - Keep update signing keys and release credentials outside GitHub.
-- Keep payment, license, and billing systems controlled by FreeWebPanel.com.
+- Keep payment, license, and billing systems separate from public source.
 - Use official release checksums and staged updates.
 - Keep FreeWebPanel trademarks and official vendor identity protected.
 - Make official updates, support, and Pro features better than unofficial copies.
